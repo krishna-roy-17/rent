@@ -1,0 +1,212 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.b1 {
+    height: 96vh;
+    /* width: 100%; */
+    background-color: #fffdd0;
+    /* background-image: url("../image/home-page.jpg"); adjust path if needed */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: darken;
+}
+
+
+
+.contact{
+    background: green;
+    padding: 5px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    color: white;
+}
+
+.auth-links {
+    display: flex;
+    gap: 120px; /* controls space between login, signup, admin */
+}
+
+.auth-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding-right: 20px;
+}
+
+
+.navbar a img{
+    height: 52px;
+    width: 80px;
+    mix-blend-mode: multiply;
+    margin-left: 10px;
+}
+.navbar p{
+    color: green;
+    font-size: 25px;
+    font-weight:300;
+    font-family:fantasy;
+    padding-right: 200px;
+    text-align: center;
+    padding-top: 10px;
+
+}
+.navbar{
+    background-color: white;
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 0 2%;
+}
+
+.navbar ul{
+    list-style-type:none ;
+    display: flex;
+    padding-right: 25px;
+}
+.navbar ul li{
+    padding: 10px 25px 10px 10px;
+    position: relative;
+}
+.navbar ul #regs{
+    border: 1px solid black;
+    background-color: #e91e63;
+}
+.navbar ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 17px;
+    /* padding-right: 10px; */
+
+    transition: all 0.2s;
+
+}
+.navbar ul li a:hover{
+    color: green;
+}
+.navbar ul #regs:hover{
+    background-color: white;
+    /* color: whitesmoke; */
+}
+.dropdown{
+    display: none;
+    width: 200px;
+}
+.navbar ul li:hover .dropdown{
+    display: block;
+    position: absolute;
+    margin-left: 10px; 
+    margin-top: 10px;
+    /* top: 100%; */
+    background-color: rgb(244, 243, 240);
+    z-index: 100;
+    transition: all 0.6s;
+
+
+}
+.navbar ul li:hover .dropdown input[type="text"] {
+    width: 90%;
+    padding:5px 8px;
+    margin-bottom: 3px;
+    margin-left: 0px;
+    margin-top: 0px
+    border  1px solid #ccc;
+    border-radius: 5px;
+}
+.navbar ul li:hover .dropdown ul{
+    display: block;
+    margin: 8px 0px 8px 15px;
+    max-height: 345px;
+    padding: 2px;
+
+}
+.navbar ul li:hover .dropdown ul li{
+    /* padding: 10px; */
+    padding: 10px 15px 10px 0px;
+    /* margin: 10px 0px; */
+    margin-left: 0px;
+    width: 200px;
+    display: block;
+    font-size: 10px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+}
+.form-box{
+    display: block;
+    height: 600px;
+    width: 490px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h2{
+    text-align: center;
+    font-size: 30px;
+}
+.error-msg {
+    background: #ffe6e6;
+    color: #c0392b;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+input{
+    width: 440px;
+    height: 15px;
+    padding: 14px;
+    margin: 10px;
+    border-radius: 10px;
+}
+textarea{
+    /* border: black; */
+    height: 35px;
+    width: 440px;
+    padding: 17.5px;
+    margin: 10px;
+    border-radius: 10px;
+
+}
+#btn {
+    height: 35px;
+    background-color: green;
+    text-align: center;
+    color: white;
+    padding: 6px 15px; 
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+#btn:hover {
+  color: green;
+  background-color: #fffdd0;
+}
+p{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 20px;
+}
+.footer p{
+    background: #000;
+    padding: 20px;
+    text-align: center;
+    /* position: relative;
+    top: 20px; */
+    color: white;
+    margin-top: 0px;
+    font-size: 15px;
+}
